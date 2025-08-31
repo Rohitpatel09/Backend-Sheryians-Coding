@@ -1,0 +1,16 @@
+express framework for node.just
+express ka use case==>routing
+routing means landing on different pages on awebsite 
+route are different url on a website
+
+example: /profile=profile pages
+/contact= contact pages
+/like/afjdjd = like photo pages
+
+routing types ==> GET , POST , PUT , PATCH , DELETE
+#GET Route==> me data url me dikhta h
+#POST Route==>url me data nhi dikhta 
+
+############################################
+Middleware--->Ek function hai jo kisi bhi route se phle chlta hai jiska mtlb aapja route chalne se phle agar app ko koio kaa karan chaahte ho to middleware ka upyog kiya jaa skta hai
+

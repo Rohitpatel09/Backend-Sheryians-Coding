@@ -1,0 +1,12 @@
+                ***Dynamic Routing***
+
+facebook.com/profile/harsh
+facebook.com/profile/harshit
+facebook.com/profile/harshita
+facebook.com/profile/hardik
+
+
+-->Aisa koi bhi route jiska koi bhi hissa baar baar same rehta hai and kuchh hissa baar baar change hota 
+facebook.com/profile/:kuchh bhi likh skte h
+
+--> Jo bhi colon ke baad likha hota h usko parmas khete h uski value req.parmas.username ke aati h

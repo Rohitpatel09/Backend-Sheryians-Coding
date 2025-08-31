@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureWeb | Your Security Toolkit</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
+   <link rel="stylesheet" href="/stylesheets/index.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <i class="bi bi-shield-lock me-2"></i>
+                <span class="fw-bold">SecureWeb</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#tools">Tools</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#reports">Reports</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-outline-light btn-sm ms-2" href="/contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-3">Your Complete Security Toolkit</h1>
+            <p class="lead mb-5">Free, fast, and reliable security tools to protect your digital presence</p>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="input-group input-group-lg">
+                        <input type="text" class="form-control" placeholder="Enter URL or IP address">
+                        <button class="btn btn-light dropdown-toggle" type="button" data-bs-toggle="dropdown">Select Tool</button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#privacy-checker">Privacy Checker</a></li>
+                            <li><a class="dropdown-item" href="#ip-locator">IP Location</a></li>
+                            <li><a class="dropdown-item" href="#vulnerability-scan">Vulnerability Scan</a></li>
+                        </ul>
+                        <button class="btn btn-light" type="button">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </div>
+                    <div class="mt-3">
+                        <span class="privacy-badge">
+                            <i class="bi bi-shield-check"></i> 100% Private & Secure
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Tools Section -->
+    <section id="tools" class="container mb-5">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Powerful Security Tools</h2>
+            <p class="text-muted">Check your digital security with our comprehensive tools</p>
+        </div>
+
+        <div class="row">
+            <!-- Privacy Checker -->
+            <div class="col-md-4">
+                <div class="card card-primary h-100">
+                    <div class="card-body text-center">
+                        <i class="bi bi-incognito tool-icon mb-3"></i>
+                        <h4 class="card-title mb-3">Privacy Checker</h4>
+                        <p class="card-text text-muted">Analyze your online footprint and discover what information is publicly available about you or your website.</p>
+                        <form class="mt-4">
+                            <div class="mb-3">
+                                <input type="text" class="form-control" placeholder="Enter email, domain, or username">
+                            </div>
+                            <button type="button" class="btn btn-primary w-100">
+                                <i class="bi bi-shield-check"></i> Check Privacy
+                            </button>
+                        </form>
+                        <div class="mt-3">
+                            <small class="text-success">
+                                <i class="bi bi-check-circle"></i> No data stored
+                            </small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- IP Location -->
+            <div class="col-md-4">
+                <div class="card card-secondary h-100">
+                    <div class="card-body text-center">
+                        <i class="bi bi-geo-alt tool-icon mb-3"></i>
+                        <h4 class="card-title mb-3">IP Location Finder</h4>
+                        <p class="card-text text-muted">Trace the geographical location of any IP address with our advanced geolocation technology.</p>
+                        <form class="mt-4">
+                            <div class="mb-3">
+                                <input type="text" class="form-control" placeholder="Enter IP address">
+                            </div>
+                            <button type="button" class="btn btn-primary w-100">
+                                <i class="bi bi-compass"></i> Find Location
+                            </button>
+                        </form>
+                        <div id="ip-results" class="mt-3 d-none">
+                            <div class="border rounded p-3 text-start">
+                                <h6 class="mb-3">Location Details</h6>
+                                <div class="row g-2">
+                                    <div class="col-6"><strong>Country:</strong> United States</div>
+                                    <div class="col-6"><strong>Region:</strong> California</div>
+                                    <div class="col-6"><strong>City:</strong> San Francisco</div>
+                                    <div class="col-6"><strong>ISP:</strong> Example ISP</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vulnerability Scanner -->
+            <div class="col-md-4">
+                <div class="card card-accent h-100">
+                    <div class="card-body text-center">
+                        <i class="bi bi-bug tool-icon mb-3"></i>
+                        <h4 class="card-title mb-3">Vulnerability Scanner</h4>
+                        <p class="card-text text-muted">Scan your website for security vulnerabilities including XSS, SQLi, and other common threats.</p>
+                        <form class="mt-4">
+                            <div class="mb-3">
+                                <input type="text" class="form-control" placeholder="Enter website URL">
+                            </div>
+                            <button type="button" class="btn btn-primary w-100">
+                                <i class="bi bi-play-circle"></i> Start Scan
+                            </button>
+                        </form>
+                        <div class="mt-3">
+                            <small class="text-muted">Free scan | No registration required</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="container mb-5">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h2 class="fw-bold mb-4">Comprehensive Security Analysis</h2>
+                <div class="d-flex mb-3">
+                    <div class="me-3">
+                        <i class="bi bi-check-circle text-success"></i>
+                    </div>
+                    <div>
+                        <h5>Real-time Results</h5>
+                        <p class="text-muted">Get instant analysis with detailed reports and actionable recommendations.</p>
+                    </div>
+                </div>
+                <div class="d-flex mb-3">
+                    <div class="me-3">
+                        <i class="bi bi-check-circle text-success"></i>
+                    </div>
+                    <div>
+                        <h5>Privacy First</h5>
+                        <p class="text-muted">We never store your data. All scans are processed securely and discarded immediately.</p>
+                    </div>
+                </div>
+                <div class="d-flex mb-3">
+                    <div class="me-3">
+                        <i class="bi bi-check-circle text-success"></i>
+                    </div>
+                    <div>
+                        <h5>Regularly Updated</h5>
+                        <p class="text-muted">Our threat database is updated daily to detect the latest security vulnerabilities.</p>
+                    </div>
+                </div>
+                <button class="btn btn-primary mt-3">
+                    Learn More About Our Technology
+                </button>
+            </div>
+            <div class="col-lg-6">
+                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Security dashboard" class="img-fluid rounded shadow">
+            </div>
+        </div>
+    </section>
+
+    <!-- Reports Section -->
+    <section id="reports" class="container mb-5">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Recent Security Reports</h2>
+            <p class="text-muted">Sample findings from our vulnerability scanner</p>
+        </div>
+
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <div class="card">
+                    <div class="card-header bg-white">
+                        <h5>Website Security Report</h5>
+                        <small class="text-muted">scan performed on example.com • 2 hours ago</small>
+                    </div>
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between mb-4">
+                            <div>
+                                <h6>Security Score</h6>
+                                <div class="d-flex align-items-center">
+                                    <div class="bg-success rounded-circle me-2" style="width: 12px; height: 12px;"></div>
+                                    <span>86/100 - Good</span>
+                                </div>
+                            </div>
+                            <div>
+                                <h6>Scan Duration</h6>
+                                <span>2 min 34 sec</span>
+                            </div>
+                        </div>
+
+                        <h6 class="mb-3">Critical Findings</h6>
+                        <div class="report-item">
+                            <div class="d-flex justify-content-between">
+                                <strong>Missing Security Headers</strong>
+                                <span class="badge bg-warning text-dark">Medium</span>
+                            </div>
+                            <p class="mb-2">The following security headers are missing: X-Content-Type-Options, X-Frame-Options, Content-Security-Policy</p>
+                            <button class="btn btn-sm btn-outline-secondary">Remediation Steps</button>
+                        </div>
+
+                        <div class="report-item">
+                            <div class="d-flex justify-content-between">
+                                <strong>Outdated Software Detected</strong>
+                                <span class="badge bg-danger">High</span>
+                            </div>
+                            <p class="mb-2">WordPress version 5.2.3 detected. This version has known security vulnerabilities. Update to latest version.</p>
+                            <button class="btn btn-sm btn-outline-secondary">Remediation Steps</button>
+                        </div>
+
+                        <div class="report-item">
+                            <div class="d-flex justify-content-between">
+                                <strong>SSL/TLS Configuration</strong>
+                                <span class="badge bg-success">Low</span>
+                            </div>
+                            <p class="mb-0">TLS 1.0 and 1.1 are still enabled. Consider disabling these older protocols for improved security.</p>
+                        </div>
+
+                        <div class="text-center mt-4">
+                            <button class="btn btn-primary me-2">
+                                <i class="bi bi-download"></i> Download Full Report
+                            </button>
+                            <button class="btn btn-outline-primary">
+                                <i class="bi bi-share"></i> Share Report
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="bg-light py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Frequently Asked Questions</h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item mb-3">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    Is your service really free?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes, our basic security scanning tools are completely free. We believe everyone should have access to essential security tools. We also offer premium features for advanced users and enterprises.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item mb-3">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    Do you store the data I enter?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    No. We do not store any of the data you enter into our tools. All analysis is performed in real-time and immediately discarded after your session ends. Your privacy is our top priority.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item mb-3">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    How accurate are your vulnerability scans?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Our scanners use up-to-date vulnerability databases and employ multiple detection techniques to ensure high accuracy. While no automated tool can catch every vulnerability, our scanners identify the vast majority of common security issues.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    Can I scan any website?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    You can scan any website that you own or have permission to scan. Unauthorized scanning of websites you don't own may be illegal and is strictly prohibited. Always ensure you have proper authorization before scanning.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-3">SecureWeb</h5>
+                    <p>Your trusted partner for online security and privacy. Free tools to help you protect your digital presence.</p>
+                    <div class="d-flex mt-3">
+                        <a href="#" class="text-white me-3"><i class="bi bi-twitter h4"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-facebook h4"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-github h4"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-linkedin h4"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3">Tools</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Privacy Checker</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">IP Locator</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Vulnerability Scan</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">SSL Checker</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3">Company</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">About Us</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Blog</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Careers</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <h5 class="fw-bold mb-3">Subscribe to our newsletter</h5>
+                    <p>Get the latest security updates and tool improvements.</p>
+                    <form>
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Your email">
+                            <button class="btn btn-light" type="button">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <hr class="my-4" style="background-color: rgba(255,255,255,0.2);">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 SecureWeb. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-white text-decoration-none me-3">Privacy Policy</a>
+                    <a href="#" class="text-white text-decoration-none me-3">Terms of Service</a>
+                    <a href="#" class="text-white text-decoration-none">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Simple form submission handling for demo purposes
+        document.querySelectorAll('button[type="button"]').forEach(button => {
+            button.addEventListener('click', function() {
+                if (this.textContent.includes('Check Privacy') || 
+                    this.textContent.includes('Find Location') || 
+                    this.textContent.includes('Start Scan')) {
+                    
+                    const input = this.closest('form').querySelector('input');
+                    if (input.value.trim() !== '') {
+                        alert('Scan initiated! In a real implementation, this would process your request.');
+                    } else {
+                        alert('Please enter a valid input.');
+                    }
+                }
+            });
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+</body>
+</html>

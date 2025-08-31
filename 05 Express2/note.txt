@@ -1,0 +1,13 @@
+Nodejs vs Express -->node is the main thing express ke code se hum server ka likh pate and server kaise react karega wo bhi express ke help se likhte hai
+
+*WHAT IS EXPRESS.JS --> is npm package or nodejs framework where inbuilt tool there which help in routing,manging the code
+
+*WHY EXPREES JS---->http is difficult to use,express makes this easier
+
+?routing-->routes bannane ke process ko hum khate hai routing means different different path on a website
+
+?Middleware--->ek function h jo ki haar route ke change hone se phle chalta h, Iska mtlb saare routes mein koi bhi chale usse phle Middleware
+
+*Request-->mein saara data hai aane waale user ki request ki taraf ka, Jaise ki uski location, device info and other things 
+
+Respond--> mein controls hote hai jinke basis pe hum server se response bhej paate hai, next is just a push so that oour request moves to the next thing which should be executed

@@ -1,0 +1,7 @@
+NPM-->node package manager
+
+npm is a place where package is present just like playstore and appstore where app kar availabel for users
+
+packages--> are prebuilt feature/cheejein 
+npm=packages ka playstore 
+package=files of codes
